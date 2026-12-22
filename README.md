@@ -3,7 +3,7 @@
 
 <h3>Efraim Luís Marcelino</h3>
 Full Stack Developer | C# | .NET | Microsoft Azure | React
-Developing modern, scalable, and efficient web applications.
+<div>Developing modern, scalable, and efficient web applications.</div>
 </div>
 
 
