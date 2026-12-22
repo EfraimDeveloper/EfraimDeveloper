@@ -1,48 +1,85 @@
+<div align="center">
+
 <img width="406" height="142" alt="Logo -full" src="https://github.com/user-attachments/assets/74a25b4d-0224-4ddb-bb47-3c99c8b963ff" />
 
+Efraim Luís Marcelino
+Full Stack Developer | C# | .NET | Microsoft Azure | React
 
+Building scalable, efficient, and modern web applications through clean code, robust architecture, and innovative solutions.
 
+</div>
 
- 
- Efraim Luís Marcelino
+👨‍💻 About Me
 
-### Full Stack Developer | C# | .NET | PHP | React| MS Azure
+I'm a Full Stack Developer focused on building modern, scalable, and high-performance applications.
 
-Sou Full Stack Developer focado no desenvolvimento de aplicações
-eficientes, escaláveis e modernas.
+My primary technologies include C#, .NET, Microsoft Azure, and React, with experience in backend development, frontend engineering, RESTful APIs, database management, and software architecture.
 
-## 🚀 Tecnologias
+I'm passionate about writing clean, maintainable code and developing reliable solutions that solve real-world problems.
 
-- C# / .NET
-- ASP.NET Core
-- PHP
-- React
-- JavaScript
-- SQL Server
-- REST APIs
-- Git / GitHub
+🚀 Tech Stack & Skills
 
-## 💻 Projetos em destaque
+Backend Development
 
-### 🔹 Portfolio
-Meu portfólio pessoal desenvolvido com React e Node.js.
+C#
+.NET 8 / ASP.NET Core
+PHP
+RESTful APIs
+Entity Framework Core
 
-### 🔹 Minimal API CRUD
-API desenvolvida com .NET 8, CRUD e testes de integração
-usando xUnit e WebApplicationFactory.
+Frontend Development
 
-### 🔹 Velnoxa CRM
-Aplicação CRM com autenticação JWT, clientes, produtos,
-leads, vendas, faturas e relatórios.
+React
+JavaScript
+HTML5 / CSS3
 
-## 📚 Atualmente
+Cloud & Database
 
-- 🔭 Desenvolvendo aplicações Full Stack
-- 🌱 Aprofundando conhecimentos em .NET e React
-- 🧪 Trabalhando com testes automatizados
-- 🏗️ Melhorando arquitetura e escalabilidade de aplicações
+Microsoft Azure
+SQL Server
 
-## 📫 Contacto
+Tools & Practices
 
-- 📧 efraimprogram@gmail.com
-- 💼 LinkedIn: [Efraim Marcelino](https://www.linkedin.com/)
+Git & GitHub
+xUnit
+Integration Testing
+JWT Authentication
+Clean Architecture
+💻 Featured Projects
+🔹 Personal Portfolio
+
+A personal portfolio showcasing my projects, technical skills, and development experience.
+
+Built with React and Node.js.
+🔹 Minimal API CRUD
+
+A RESTful API developed with .NET 8, following modern development practices.
+
+CRUD operations
+Integration testing
+xUnit
+WebApplicationFactory
+🔹 Velnoxa CRM
+
+A CRM application designed to manage business operations and customer relationships.
+
+JWT Authentication
+Customer and Product Management
+Lead and Sales Management
+Invoice Management
+Reporting System
+📚 Currently Working On
+🔭 Building full-stack applications using C#, .NET, and React.
+☁️ Expanding my knowledge of Microsoft Azure and cloud technologies.
+🧪 Improving software quality through automated and integration testing.
+🏗️ Exploring scalable architectures and software engineering best practices.
+🌱 Continuously learning and improving my development skills.
+📫 Let's Connect
+📧 Email: efraimprogram@gmail.com
+💼 LinkedIn: Efraim Marcelino
+
+<div align="center">
+
+Building solutions. Writing clean code. Growing every day.
+
+</div>
